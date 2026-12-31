@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: FibreMaranta-LibCharacterWidgets
+## Notes: Reusable native-style Character Window content widgets.
+## Author: FibreMaranta
+## Version: 2027.01.0
+
+LibCharacterWidgets.lua

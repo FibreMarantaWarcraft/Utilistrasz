@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: FibreMaranta-LibTabsMail
+## Notes: Extensible right-side tab host for Blizzard's mailbox.
+## Author: FibreMaranta
+## Version: 2027.01.0
+
+LibTabsMail.lua

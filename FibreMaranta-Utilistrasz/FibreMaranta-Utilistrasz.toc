@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: FibreMaranta-Utilistrasz
+## Notes: Utilistrasz Core for WoW Forever.
+## Author: FibreMaranta
+## Version: 2027.01.0
+## SavedVariables: UtilistraszDB
+## LoadSavedVariablesFirst: 1
+
+Core/ErrorCatcher.lua
+Core/Bootstrap.lua
+Core/MailRecipientPolicy.lua
+Core/Settings.lua
+Core/ErrorCatcherUI.lua
+Core/ErrorCatcherMinimap.lua
+Core/UpdateLog.lua
+Core/UpdateLogUI.lua
+Core/UpdateLogMicroMenu.lua
+Core/UpdateLogCatalog.lua
+Core/UpdateLogOtherAddons.lua
+Core/UpdateLogWindowCapture.lua

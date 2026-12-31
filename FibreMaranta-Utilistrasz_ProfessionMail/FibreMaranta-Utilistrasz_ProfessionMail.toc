@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: FibreMaranta-Utilistrasz: Profession Mail
+## Notes: Forever mailbox profession/material routing and assisted mail preparation; never sends automatically.
+## Author: FibreMaranta
+## Version: 2027.01.0
+## X-Utilistrasz-Edition: Forever
+## Dependencies: FibreMaranta-Utilistrasz, FibreMaranta-LibTabsMail, FibreMaranta-LibMailPreparation
+## OptionalDeps: FibreMaranta-Utilistrasz_Characters
+
+ProfessionMail.lua
+ProfessionMailUI.lua

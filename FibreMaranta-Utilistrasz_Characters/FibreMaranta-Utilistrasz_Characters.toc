@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: FibreMaranta-Utilistrasz: Character Roles
+## Notes: Character-sheet manager for account characters, crafters and bank alts.
+## Author: FibreMaranta
+## Version: 2027.1.0
+## X-Utilistrasz-Edition: Forever
+## Dependencies: FibreMaranta-Utilistrasz, FibreMaranta-LibTabsMail, FibreMaranta-LibTabsCharacter, FibreMaranta-LibTabsProfessions, FibreMaranta-LibCharacterWidgets
+## OptionalDeps: FibreMaranta-LibCharacterInfo
+
+CharacterRoles.lua
+CharacterRolesUI.lua
+CharacterRolesCharacterSheet.lua
+CharacterDetails.lua
+CharacterRolesProfessions.lua
+CharacterRolesMail.lua

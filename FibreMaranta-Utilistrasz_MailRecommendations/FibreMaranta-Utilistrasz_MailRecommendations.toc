@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: FibreMaranta-Utilistrasz: Mail Recommendations
+## Notes: Suggests useful items to mail to remembered characters; never sends automatically.
+## Author: FibreMaranta
+## Version: 2027.01.0
+## X-Utilistrasz-Edition: Forever
+## Dependencies: FibreMaranta-Utilistrasz, FibreMaranta-LibTabsMail, FibreMaranta-LibMailPreparation, FibreMaranta-Utilistrasz_Characters
+
+MailRecommendations.lua
+MailRecommendationsUI.lua

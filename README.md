@@ -6,7 +6,7 @@ The following addons are part of the Utilistrasz suite:
 
 | Addon | Edition | Purpose | Can be disabled? |
 | --- | --- | --- | --- |
-| `Utilistrasz` | Retail, Forever | Shared SavedVariables, bootstrap, Settings helpers and persistent Error Catcher | Required by enabled Utilistrasz modules |
+| `FibreMaranta-Utilistrasz` | Retail, Forever | Shared SavedVariables, bootstrap, Settings helpers and persistent Error Catcher | Required by enabled Utilistrasz modules |
 | `FibreMaranta-Utilistrasz_MailRecommendations` | Retail, Forever | Mailbox recommendations from remembered character needs; prepares suggested item mail but never sends | Yes |
 | `FibreMaranta-Utilistrasz_ProfessionMail` | Retail, Forever | Mailbox profession tracking, saved crafters, material routing and assisted multi-mail preparation | Yes |
 

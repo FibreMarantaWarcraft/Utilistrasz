@@ -12,3 +12,6 @@ The following addons are part of the Utilistrasz suite:
 
 ## Feedback
 
+Please do one of the following:
+- For general feedback: Email fibremaranta-feedback.immobile363@passfwd.com
+- For problems: Create a GitHub issue (see 'Issues' tab)

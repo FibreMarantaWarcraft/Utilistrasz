@@ -12,4 +12,4 @@ Mail Recommendations, at present, helps you put spare bags to good use by sugges
 
 ## Feedback
 
-Please see https://github.com/cyclermagic-projects/Utilistrasz/blob/main/README.md
+Please see https://github.com/FibreMarantaWarcraft/Utilistrasz/blob/main/README.md#feedback

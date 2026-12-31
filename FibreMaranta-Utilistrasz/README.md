@@ -13,4 +13,4 @@ Utilistrasz Forever (AKA FibreMaranta-Utilistrasz) is the core of the Utilistras
 
 ## Feedback
 
-Please see https://github.com/cyclermagic-projects/Utilistrasz/blob/main/README.md
+Please see https://github.com/FibreMarantaWarcraft/Utilistrasz/blob/main/README.md#feedback
